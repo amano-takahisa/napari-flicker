@@ -2,6 +2,8 @@
 
 Blink selected layers in [napari](https://napari.org/) to compare them visually.
 
+https://github.com/user-attachments/assets/845817e9-9fb3-4653-ae04-927c8075b703
+
 ## Installation
 
 Install the plugin with pip:
